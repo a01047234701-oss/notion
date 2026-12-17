@@ -1,0 +1,8 @@
+﻿source,status,detail
+ECOS 817Y002/010210000 국고채10년,OK,1240일 2021-12-01~2026-12-17
+ECOS 901Y009/0 소비자물가 총지수,OK,2020-11~2026-11
+FRED DGS10,OK,1279일 2021-11-01~2026-12-15
+FRED DFII10,OK,1279일 2021-11-01~2026-12-15
+FRED T10YIE,OK,1280일 2021-11-01~2026-12-16
+data.go.kr service/GetBondSecuritiesInfoService/getBondPriceInfo,오류 12,해당 오픈API 서비스가 없거나 폐기됨
+data.go.kr GetBondSecuritiesInfoService_V2/getBondPriceInfo_V2,오류 01,어플리케이션 에러
